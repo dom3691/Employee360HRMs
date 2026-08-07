@@ -9,6 +9,8 @@ from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 import datetime
 
+import utils.transport
+import utils.session
 OUTPUT = "/workspace/docs/Employee360-HRMS-PRD.docx"
 
 
